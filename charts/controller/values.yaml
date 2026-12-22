@@ -1,6 +1,6 @@
 image:
   repository: sihanudayaratna/launchpad-controller
-  tag: 9a8a7c801f2e62a2eabd5e7b99fc895885a2a916
+  tag: 607b98af28e44b9d3523bd1a3aba082e1a081c81
   pullPolicy: IfNotPresent
 
 replicaCount: 1
